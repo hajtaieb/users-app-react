@@ -1,0 +1,34 @@
+body {
+  background: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+input {
+  width: 300px;
+  padding: 10px;
+  margin: 20px auto;
+  display: block;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.user-card {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 15px; 
+  max-width: 500px;
+  margin: 15px auto;
+}
+.user-card:hover {
+  transform: translateY(-5px);
+}
+input:focus {
+  outline: none;
+  border-color: royalblue;
+}
